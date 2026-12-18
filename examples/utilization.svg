@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310" role="img" aria-labelledby="title description">
+<title id="title">Monthly benefits utilization by region</title>
+<desc id="description">Synthetic January to March 2026. North: 48.33, 60, 66.67 percent. South: 50, 55, 62.5 percent.</desc>
+<rect width="760" height="310" rx="14" fill="#f2f6fa"/>
+<g font-family="system-ui,sans-serif" fill="#142939">
+<text x="30" y="42" font-size="22" font-weight="700">Monthly utilization by region</text>
+<text x="30" y="65" font-size="13">Share of eligible members with a paid claim · synthetic data</text>
+<path d="M 85 243 H 704" stroke="#c7d5df"/>
+<text x="73" y="247" font-size="12" text-anchor="end">0%</text>
+<path d="M 85 206 H 704" stroke="#c7d5df"/>
+<text x="73" y="210" font-size="12" text-anchor="end">25%</text>
+<path d="M 85 169 H 704" stroke="#c7d5df"/>
+<text x="73" y="173" font-size="12" text-anchor="end">50%</text>
+<path d="M 85 132 H 704" stroke="#c7d5df"/>
+<text x="73" y="136" font-size="12" text-anchor="end">75%</text>
+<path d="M 85 95 H 704" stroke="#c7d5df"/>
+<text x="73" y="99" font-size="12" text-anchor="end">100%</text>
+<rect x="140" y="171.47160000000002" width="58" height="71.52839999999999" rx="3" fill="#174d76"/>
+<text x="169" y="164.47160000000002" font-size="12" text-anchor="middle">48.33%</text>
+<rect x="208" y="169" width="58" height="74" rx="3" fill="#00776b"/>
+<text x="237" y="162" font-size="12" text-anchor="middle">50%</text>
+<rect x="342" y="154.2" width="58" height="88.8" rx="3" fill="#174d76"/>
+<text x="371" y="147.2" font-size="12" text-anchor="middle">60%</text>
+<rect x="410" y="161.6" width="58" height="81.4" rx="3" fill="#00776b"/>
+<text x="439" y="154.6" font-size="12" text-anchor="middle">55%</text>
+<rect x="544" y="144.3284" width="58" height="98.6716" rx="3" fill="#174d76"/>
+<text x="573" y="137.3284" font-size="12" text-anchor="middle">66.67%</text>
+<rect x="612" y="150.5" width="58" height="92.5" rx="3" fill="#00776b"/>
+<text x="641" y="143.5" font-size="12" text-anchor="middle">62.5%</text>
+<text x="203" y="266" text-anchor="middle" font-size="13">Jan 2026</text>
+<text x="405" y="266" text-anchor="middle" font-size="13">Feb 2026</text>
+<text x="607" y="266" text-anchor="middle" font-size="13">Mar 2026</text>
+<text x="140" y="295" fill="#174d76" font-size="13">■ North</text>
+<text x="222" y="295" fill="#00776b" font-size="13">■ South</text>
+</g></svg>
