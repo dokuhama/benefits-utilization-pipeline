@@ -1,0 +1,5 @@
+bucket,claims,amount_cents
+denied,1,0
+included_paid,174,344450
+no_matching_eligibility,1,2500
+reversed,1,0
