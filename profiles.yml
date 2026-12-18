@@ -1,0 +1,7 @@
+benefits_utilization:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: outputs/benefits.duckdb
+      threads: 1

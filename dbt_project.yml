@@ -1,0 +1,7 @@
+name: benefits_utilization
+version: '1.0.0'
+config-version: 2
+profile: benefits_utilization
+models:
+  benefits_utilization:
+    +materialized: table
