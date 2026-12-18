@@ -2,7 +2,10 @@
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB) ![dbt](https://img.shields.io/badge/dbt-Core-FF694B) ![DuckDB](https://img.shields.io/badge/DuckDB-local-FFF000) ![Airflow](https://img.shields.io/badge/Airflow-orchestration-017CEE)
 
-<p align="center"><strong>From versioned claim events to auditable monthly metrics</strong><br>Model eligibility, separate exceptions, and reconcile the dollars before publishing.</p>
+<p align="center">
+  <strong>Auditable Benefits Reporting</strong><br>
+  A dbt and Airflow pipeline that links claims to member eligibility, flags exceptions, and reconciles payments before publishing monthly utilization metrics.
+</p>
 
 ## Table of Contents
 
