@@ -93,4 +93,4 @@ This is a local portfolio project, not a deployed claims system. It assumes one 
 
 ## Author
 
-Derek Okuhama · Independent portfolio project
+Derek Okuhama ·
