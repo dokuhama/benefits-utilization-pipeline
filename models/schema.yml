@@ -1,0 +1,50 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: raw_eligibility
+        description: One eligible member per service month, with one reporting region.
+        columns:
+          - name: member_id
+            data_tests: [not_null]
+          - name: month
+            data_tests: [not_null]
+          - name: region
+            data_tests: [not_null]
+      - name: raw_claim_events
+        description: Versioned claim events; identical retransmissions may appear.
+        columns:
+          - name: claim_id
+            data_tests: [not_null]
+          - name: member_id
+            data_tests: [not_null]
+          - name: service_date
+            data_tests: [not_null]
+          - name: version
+            data_tests: [not_null]
+          - name: amount_cents
+            data_tests: [not_null]
+          - name: status
+            data_tests:
+              - not_null
+              - accepted_values:
+                  arguments:
+                    values: [paid, reversed, denied]
+
+models:
+  - name: stg_claims
+    description: One latest state per claim ID.
+    columns:
+      - name: claim_id
+        data_tests: [unique, not_null]
+  - name: claim_disposition
+    description: One latest claim matched to eligibility and assigned to one bucket.
+    columns:
+      - name: claim_id
+        data_tests: [unique, not_null]
+  - name: monthly_utilization
+    description: One reporting row per service month and region.
+  - name: reconciliation
+    description: Claim counts and recorded cents by latest-claim disposition.
