@@ -1,0 +1,7 @@
+month,region,eligible_members,members_with_paid_claim,utilization_pct,paid_claims,paid_cents
+2026-01-01,North,60,29,48.33,29,40600
+2026-01-01,South,40,20,50.0,21,57250
+2026-02-01,North,60,36,60.0,36,52650
+2026-02-01,South,40,22,55.0,22,61325
+2026-03-01,North,60,40,66.67,41,62000
+2026-03-01,South,40,25,62.5,25,70625
